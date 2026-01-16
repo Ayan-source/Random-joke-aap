@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Joke App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Joke Generator</h1>
+        <p class="subtitle">Click the button to brighten your day!</p>
+      </div>
+
+      <button type="submit" id="jokeBtn">
+        <i class="fas fa-dice"></i>
+        <span>Get a Random Joke</span>
+      </button>
+
+      <div class="container2">
+        <div class="joke-card">
+          <div class="joke-label">
+            <i class="fas fa-question-circle"></i> Setup
+          </div>
+          <p class="joke"></p>
+        </div>
+        <div class="punchline-card">
+          <div class="joke-label">
+            <i class="fas fa-laugh-beam"></i> Punchline
+          </div>
+          <p class="Ans"></p>
+        </div>
+      </div>
+
+      <div class="footer">
+        <p>Made with <i class="fas fa-heart"></i> for laughs</p>
+      </div>
+    </div>
+    <script src="joke.js"></script>
+  </body>
+</html>
